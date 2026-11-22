@@ -1,0 +1,6 @@
+{
+  "name": "CalcLab C — Scientific Calculator in C",
+  "description": "A scientific calculator built in C11 with a recursive-descent math parser, live GCC compilation, interactive CLI terminal, and precision keypad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
